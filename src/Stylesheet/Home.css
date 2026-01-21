@@ -1,0 +1,302 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.hero-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+}
+
+.hero-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 40px;
+}
+
+/* ================= Avatar ================= */
+
+.avatar-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-ring {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatar-ring img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.online-dot {
+  position: absolute;
+  bottom: 14px;
+  right: 14px;
+  width: 16px;
+  height: 16px;
+  background: #22c55e;
+  border: 3px solid #fff;
+  border-radius: 50%;
+}
+
+.badge {
+  padding: 10px 20px;
+  background: #eaf2ff;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 999px;
+}
+
+/* ================= Content ================= */
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+
+.heading-en {
+  font-size: 56px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.heading-ta {
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.hero-content h1 span {
+  color: #2563eb;
+}
+
+.hero-content p {
+  max-width: 720px;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.p-en {
+  font-size: 18px;
+}
+
+.p-ta {
+  font-size: 14px;
+}
+
+/* ================= Buttons ================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.btn-flex {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .hero-container {
+    padding: 32px;
+    gap: 28px;
+  }
+
+  .heading-ta {
+    font-size: 24px;
+  }
+
+  .p-ta {
+    font-size: 13px;
+  }
+
+  .hero-content p {
+    font-size: 17px;
+  }
+
+  .avatar-ring {
+    width: 140px;
+    height: 140px;
+  }
+
+  .avatar-ring img {
+    width: 130px;
+    height: 130px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  .btn-flex {
+    flex-wrap: nowrap;
+  }
+
+  /* .hero-content h1 {
+    font-size: 40px;
+  } */
+
+  .heading-ta {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .p-ta {
+    font-size: 12.5px;
+  }
+
+  .hero-content p {
+    font-size: 12px;
+    max-width: 100%;
+  }
+
+  .hero-actions {
+    justify-content: center;
+    gap: 26px;
+  }
+
+  .primary-btn,
+  .icon-btn {
+    font-size: 13px;
+  }
+
+  .avatar-ring {
+    width: 120px;
+    height: 120px;
+  }
+
+  .avatar-ring img {
+    width: 110px;
+    height: 110px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-container {
+    padding: 20px 16px;
+    gap: 20px;
+  }
+
+  .hero-content {
+    text-align: start;
+  }
+
+  .hero-content h1 {
+    line-height: 1.2;
+  }
+
+  .heading-ta {
+    font-size: 14px;
+  }
+
+  .heading-en {
+    font-size: 32px;
+  }
+
+  .p-ta {
+    font-size: 12px;
+    text-align: justify;
+  }
+
+  .p-en {
+    font-size: 12px;
+  }
+
+  .hero-content p {
+    text-align: justify;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .primary-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .icon-btn {
+    justify-content: center;
+  }
+
+  .badge {
+    font-size: 10px;
+    padding: 8px 16px;
+  }
+
+  .avatar-ring {
+    width: 100px;
+    height: 100px;
+  }
+
+  .avatar-ring img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .online-dot {
+    width: 14px;
+    height: 14px;
+    bottom: 10px;
+    right: 10px;
+  }
+}

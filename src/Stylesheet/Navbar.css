@@ -1,0 +1,165 @@
+/*  Navbar Components  */
+
+.Navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 8%;
+}
+
+.Nav-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.Nav-List ul {
+    display: flex;
+    list-style: none;
+    gap: 36px;
+}
+
+.lang-select {
+    height: 36px;
+    padding: 0 10px;
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1f2937;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.lang-select:focus {
+    outline: none;
+}
+
+.lang-select:disabled {
+    color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.Nav-icon {
+    background-color: #2463eb;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 4px;
+}
+
+.Nav-List {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.Nav-List ul li a {
+    position: relative;
+    text-decoration: none;
+    color: #333;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+
+.Nav-List ul li a:hover {
+    color: #2463eb;
+}
+
+.Nav-List ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -6px;
+    background-color: #2463eb;
+    transition: width 0.3s ease;
+}
+
+.Nav-List ul li a:hover::after {
+    width: 100%;
+}
+
+.hamburger {
+    display: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #111827;
+}
+
+@media (max-width: 1024px) {
+
+    .Navbar {
+        padding: 18px 6%;
+    }
+
+    .Nav-List ul {
+        gap: 28px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    /* ===== Navbar ===== */
+    .Navbar {
+        padding: 6px 10px;
+        position: relative;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .Nav-List {
+        position: absolute;
+        top: 100%;
+        z-index: 1;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #F9FAFB;
+        padding: 0 6%;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+        border-top: 1px solid #e5e7eb;
+    }
+
+    .Nav-List.active {
+        max-height: 400px;
+        padding: 20px 6%;
+    }
+
+    .Nav-List ul {
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .Nav-List ul li a {
+        font-size: 16px;
+    }
+
+    .lang-select {
+        padding: 0 100px;
+        border-radius: 0;
+        cursor: pointer;
+        border: 1px solid black;
+        border-radius: 10px;
+        margin: auto;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .para {
+        font-size: 10px;
+    }
+
+}

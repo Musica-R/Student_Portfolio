@@ -1,0 +1,498 @@
+{
+    "en": {
+        "navbar": {
+            "brand": "Alex",
+            "role": "Frontend Developer",
+            "home": "Home",
+            "about": "About",
+            "contact": "Contact"
+        },
+        "home": {
+            "badge": "Full Stack Developer & Designer",
+            "greeting": "Hi, I'm",
+            "name": "Alex Morgan",
+            "description": "I build accessible, pixel-perfect, and performant web experiences. Currently a Student at Tech University, specializing in React and Modern UI.",
+            "viewPortfolio": "View Portfolio",
+            "contact": "Contact Me",
+            "resume": "Resume"
+        },
+        "skills": {
+            "title": "Skills & Expertise",
+            "subtitle": "A comprehensive toolset for building modern digital products.",
+            "technical": {
+                "title": "Technical Skills",
+                "items": [
+                    "React & Next.js",
+                    "TypeScript",
+                    "Tailwind CSS",
+                    "Node.js"
+                ]
+            },
+            "tools": {
+                "title": "Tools & Software",
+                "items": [
+                    "Figma",
+                    "Git & GitHub",
+                    "VS Code",
+                    "Adobe XD"
+                ]
+            },
+            "soft": {
+                "title": "Soft Skills",
+                "items": [
+                    "Communication",
+                    "Teamwork",
+                    "Time Management"
+                ]
+            }
+        },
+        "projects": {
+            "title": "Featured Projects",
+            "subtitle": "A selection of my recent work, ranging from web applications to design systems.",
+            "items": [
+                {
+                    "badge": "Web App",
+                    "title": "E-Commerce Dashboard",
+                    "description": "A comprehensive analytics dashboard for online retailers with real-time data visualization.",
+                    "tech": [
+                        "React",
+                        "TypeScript",
+                        "Recharts",
+                        "Tailwind"
+                    ]
+                },
+                {
+                    "badge": "Mobile",
+                    "title": "Travel Companion App",
+                    "description": "Mobile-first application for planning trips, booking activities, and sharing itineraries.",
+                    "tech": [
+                        "React Native",
+                        "Firebase",
+                        "Maps API"
+                    ]
+                },
+                {
+                    "badge": "Design",
+                    "title": "Portfolio Design System",
+                    "description": "A reusable component library and design system for personal portfolio websites.",
+                    "tech": [
+                        "Figma",
+                        "Storybook",
+                        "CSS Modules"
+                    ]
+                },
+                {
+                    "badge": "Web App",
+                    "title": "Finance Tracker",
+                    "description": "Personal finance application for tracking expenses and setting budgets.",
+                    "tech": [
+                        "Vue.js",
+                        "TypeScript",
+                        "Recharts"
+                    ]
+                },
+                {
+                    "badge": "Backend",
+                    "title": "Task Management API",
+                    "description": "RESTful API for a collaborative task management platform with real-time updates.",
+                    "tech": [
+                        "Node.js",
+                        "Express",
+                        "MongoDB",
+                        "Socket.io"
+                    ]
+                },
+                {
+                    "badge": "Website",
+                    "title": "Health & Wellness Blog",
+                    "description": "Content platform focusing on holistic health with newsletter integration.",
+                    "tech": [
+                        "Next.js",
+                        "Sanity CMS",
+                        "Vercel"
+                    ]
+                }
+            ],
+            "button": "View Details"
+        },
+        "experience": {
+            "title": "Experience",
+            "subtitle": "My professional journey and work history.",
+            "items": [
+                {
+                    "role": "Frontend Developer Intern",
+                    "company": "TechSolutions Inc.",
+                    "date": "Jun 2023 - Aug 2023",
+                    "description": "Collaborated with the design team to implement responsive UI components using React and Tailwind CSS. Improved site performance by 20%."
+                },
+                {
+                    "role": "Freelance Web Developer",
+                    "company": "Self-Employed",
+                    "date": "Jan 2022 - Present",
+                    "description": "Building custom websites for local businesses and startups. Managing client requirements, design, and deployment processes."
+                },
+                {
+                    "role": "Web Development Teaching Assistant",
+                    "company": "University Tech Club",
+                    "date": "Sep 2022 - May 2023",
+                    "description": "Mentored 30+ students in HTML, CSS, and JavaScript basics. Organized coding workshops and hackathons."
+                }
+            ]
+        },
+        "certification": {
+            "title": "Certificates & Achievements",
+            "subtitle": "Continuous learning and professional recognition.",
+            "view": "View Certificate",
+            "certificates": [
+                {
+                    "title": "Meta Frontend Developer",
+                    "org": "Coursera",
+                    "year": "2023"
+                },
+                {
+                    "title": "AWS Cloud Practitioner",
+                    "org": "Amazon Web Services",
+                    "year": "2023"
+                },
+                {
+                    "title": "UI/UX Design Specialization",
+                    "org": "Coursera",
+                    "year": "2022"
+                },
+                {
+                    "title": "JavaScript Algorithms",
+                    "org": "FreeCodeCamp",
+                    "year": "2022"
+                }
+            ],
+            "testimonialTitle": "What People Say",
+            "testimonials": [
+                {
+                    "text": "Alex delivered an exceptional website for our startup. The attention to detail and responsiveness was outstanding. Highly recommended!",
+                    "name": "Sarah Johnson",
+                    "role": "CEO, StartUp Inc."
+                },
+                {
+                    "text": "Very professional and clean work. Communication was clear and delivery was on time.",
+                    "name": "David Miller",
+                    "role": "Product Manager"
+                },
+                {
+                    "text": "Amazing UI/UX skills. The final result exceeded our expectations.",
+                    "name": "Emma Wilson",
+                    "role": "Design Lead"
+                }
+            ]
+        },
+        "footer": {
+            "name": "Alex Morgan",
+            "tagline": "Building digital experiences that matter.",
+            "rights": "© 2026 Alex Morgan. All rights reserved.",
+            "madeWith": "Made with",
+            "using": "using React & Tailwind"
+        },
+        "about": {
+            "title": "About Me",
+            "intro": "I'm a passionate developer with a keen eye for design. My journey started with a curiosity for how things work on the web, and it has evolved into a career of building meaningful digital experiences.",
+            "educationTitle": "Education",
+            "education": {
+                "degree": "Bachelor of Science in Computer Science",
+                "university": "Tech University",
+                "description": "Specialized in Software Engineering and Human-Computer Interaction. Graduated with honors.",
+                "tags": [
+                    "GPA: 3.8/4.0",
+                    "Dean’s List",
+                    "CS Club President"
+                ],
+                "year": "2020 - 2024"
+            },
+            "lifeWorkTitle": "Life & Work",
+            "achievementsTitle": "Key Achievements",
+            "achievements": [
+                {
+                    "title": "Hackathon Winner",
+                    "desc": "First place in State Hackathon 2023"
+                },
+                {
+                    "title": "Open Source",
+                    "desc": "500+ contributions to major repos"
+                },
+                {
+                    "title": "Top Rated",
+                    "desc": "Top rated freelancer on Upwork"
+                },
+                {
+                    "title": "Published",
+                    "desc": "Tech article featured in Daily.dev"
+                }
+            ],
+            "resumeBtn": "Download Full Resume"
+        },
+        "contact": {
+            "title": "Get In Touch",
+            "subtitle": "Have a project in mind or just want to say hi? I'd love to hear from you.",
+            "detailsTitle": "Contact Details",
+            "email": "Email",
+            "whatsapp": "WhatsApp",
+            "location": "Location",
+            "place": "San Francisco, CA (Remote available)",
+            "connectTitle": "Connect",
+            "messageTitle": "Send me a message",
+            "nameLabel": "Name",
+            "namePlaceholder": "Your name",
+            "emailLabel": "Email",
+            "emailPlaceholder": "your@email.com",
+            "messageLabel": "Message",
+            "messagePlaceholder": "Tell me about your project...",
+            "sendBtn": "Send Message"
+        }
+    },
+    "ta": {
+        "navbar": {
+            "brand": "அலெக்ஸ்",
+            "role": "முன்நிலை மென்பொருள் டெவலப்பர்",
+            "home": "முகப்பு",
+            "about": "எங்களை பற்றி",
+            "contact": "தொடர்பு"
+        },
+        "home": {
+            "badge": "முழு ஸ்டாக் டெவலப்பர் & வடிவமைப்பாளர்",
+            "greeting": "வணக்கம், நான்",
+            "name": "அலெக்ஸ் மோர்கன்",
+            "description": "அணுகக்கூடிய, துல்லியமான மற்றும் வேகமான வலை அனுபவங்களை உருவாக்குகிறேன். தற்போது Tech University-யில் மூத்த மாணவராக React மற்றும் Modern UI-யில் சிறப்பு பயிற்சி பெற்றுள்ளேன்.",
+            "viewPortfolio": "போர்ட்ஃபோலியோ பார்க்க",
+            "contact": "தொடர்பு கொள்ள",
+            "resume": "சுயவிவரம்"
+        },
+        "skills": {
+            "title": "திறன்கள் & நிபுணத்துவம்",
+            "subtitle": "நவீன டிஜிட்டல் தயாரிப்புகளை உருவாக்க முழுமையான திறன் தொகுப்பு.",
+            "technical": {
+                "title": "தொழில்நுட்ப திறன்கள்",
+                "items": [
+                    "ரியாக்ட் மற்றும் நெக்ஸ்ட் ஜெ.எஸ்",
+                    "டைப் ஸ்கிரிப்ட்",
+                    "டெய்ல்விண்ட் சிஎஸ்எஸ்",
+                    "நோட் ஜெ.எஸ்"
+                ]
+            },
+            "tools": {
+                "title": "கருவிகள் & மென்பொருட்கள்",
+                "items": [
+                    "பிக்மா",
+                    "கிட் மற்றும் கிட்ஹப்",
+                    "வி.எஸ். கோடு",
+                    "அடோபி எக்ஸ்.டி"
+                ]
+            },
+            "soft": {
+                "title": "மென்மையான திறன்கள்",
+                "items": [
+                    "தொடர்பு திறன்",
+                    "குழு வேலை",
+                    "நேர மேலாண்மை"
+                ]
+            }
+        },
+        "projects": {
+            "title": "சிறப்பு திட்டங்கள்",
+            "subtitle": "எனது சமீபத்திய பணிகளில் இருந்து தேர்ந்தெடுக்கப்பட்ட திட்டங்கள் — வலை பயன்பாடுகள் முதல் வடிவமைப்பு அமைப்புகள் வரை.",
+            "items": [
+                {
+                    "badge": "வலை பயன்பாடு",
+                    "title": "மின்னணு வர்த்தக டாஷ்போர்டு",
+                    "description": "நேரடி தரவு காட்சிப்படுத்தலுடன் ஆன்லைன் வணிகங்களுக்கு முழுமையான பகுப்பாய்வு டாஷ்போர்டு.",
+                    "tech": [
+                        "ரியாக்ட்",
+                        "டைப் ஸ்கிரிப்ட்",
+                        "ரீசார்ட்ஸ்",
+                        "டெய்ல்விண்ட்"
+                    ]
+                },
+                {
+                    "badge": "மொபைல்",
+                    "title": "பயண உதவி பயன்பாடு",
+                    "description": "பயண திட்டமிடல், செயல்பாடுகள் முன்பதிவு மற்றும் பயண அட்டவணை பகிர்வுக்கான மொபைல் பயன்பாடு.",
+                    "tech": [
+                        "ரியாக்ட் நேட்டிவ்",
+                        "பயர்பேஸ்",
+                        "வரைபட ஏபிஐ"
+                    ]
+                },
+                {
+                    "badge": "வடிவமைப்பு",
+                    "title": "போர்ட்ஃபோலியோ வடிவமைப்பு அமைப்பு",
+                    "description": "தனிப்பட்ட போர்ட்ஃபோலியோ வலைத்தளங்களுக்கான மீள்பயன்படுத்தக்கூடிய கூறு நூலகம்.",
+                    "tech": [
+                        "பிக்மா",
+                        "ஸ்டோரி புக்",
+                        "சிஎஸ்எஸ் மொட்யூல்கள்"
+                    ]
+                },
+                {
+                    "badge": "வலை பயன்பாடு",
+                    "title": "நிதி கண்காணிப்பு",
+                    "description": "செலவுகளை கண்காணித்து பட்ஜெட் அமைப்பதற்கான தனிப்பட்ட நிதி பயன்பாடு.",
+                    "tech": [
+                        "வ்யூ ஜெ.எஸ்",
+                        "டைப் ஸ்கிரிப்ட்",
+                        "ரீசார்ட்ஸ்"
+                    ]
+                },
+                {
+                    "badge": "பின்தளம்",
+                    "title": "பணி மேலாண்மை API",
+                    "description": "நேரடி புதுப்பிப்புகளுடன் கூடிய குழு பணி மேலாண்மை REST API.",
+                    "tech": [
+                        "நோட் ஜெ.எஸ்",
+                        "எக்ஸ்பிரஸ்",
+                        "மாங்கோ டிபி",
+                        "சாக்கெட் ஐ.ஓ"
+                    ]
+                },
+                {
+                    "badge": "வலைத்தளம்",
+                    "title": "ஆரோக்கிய & நலன் வலைப்பதிவு",
+                    "description": "செய்திமடல் இணைப்புடன் முழுமையான ஆரோக்கியத்தை மையமாகக் கொண்ட உள்ளடக்க தளம்.",
+                    "tech": [
+                        "நெக்ஸ்ட் ஜெ.எஸ்",
+                        "சானிட்டி சிஎம்எஸ்",
+                        "வர்செல்"
+                    ]
+                }
+            ],
+            "button": "விவரங்களை காண்க"
+        },
+        "experience": {
+            "title": "அனுபவம்",
+            "subtitle": "எனது தொழில்முறை பயணம் மற்றும் பணிச்சரிதை.",
+            "items": [
+                {
+                    "role": "முன்தள டெவலப்பர் பயிற்சியாளர்",
+                    "company": "TechSolutions Inc.",
+                    "date": "ஜூன் 2023 - ஆகஸ்ட் 2023",
+                    "description": "React மற்றும் Tailwind CSS பயன்படுத்தி பதிலளிக்கும் UI கூறுகளை உருவாக்க வடிவமைப்பு குழுவுடன் இணைந்து பணியாற்றினேன். தள செயல்திறனை 20% உயர்த்தினேன்."
+                },
+                {
+                    "role": "ஃப்ரீலான்ஸ் வலை டெவலப்பர்",
+                    "company": "சுய தொழில்",
+                    "date": "ஜனவரி 2022 - தற்போது",
+                    "description": "உள்ளூர் வணிகங்கள் மற்றும் ஸ்டார்ட்அப்புகளுக்கான தனிப்பயன் வலைத்தளங்களை உருவாக்குதல். கிளையண்ட் தேவைகள், வடிவமைப்பு மற்றும் வெளியீட்டை நிர்வகித்தல்."
+                },
+                {
+                    "role": "வலை மேம்பாட்டு கற்பித்தல் உதவியாளர்",
+                    "company": "பல்கலைக்கழக தொழில்நுட்ப கிளப்",
+                    "date": "செப்டம்பர் 2022 - மே 2023",
+                    "description": "HTML, CSS மற்றும் JavaScript அடிப்படைகளை 30+ மாணவர்களுக்கு கற்பித்தேன். கோடிங் வேலைப்பாடுகள் மற்றும் ஹேக்கத்தான்களை ஏற்பாடு செய்தேன்."
+                }
+            ]
+        },
+        "certification": {
+            "title": "சான்றிதழ்கள் & சாதனைகள்",
+            "subtitle": "தொடர்ச்சியான கற்றல் மற்றும் தொழில்முறை அங்கீகாரம்.",
+            "view": "சான்றிதழ் பார்க்க",
+            "certificates": [
+                {
+                    "title": "மெட்டா முன்னணி வடிவமைப்பாளர்",
+                    "org": "Coursera",
+                    "year": "2023"
+                },
+                {
+                    "title": "ஏடபிள்யூஎஸ் கிளவுட் பயிற்சியாளர்",
+                    "org": "Amazon Web Services",
+                    "year": "2023"
+                },
+                {
+                    "title": "யூஐ/யூஎக்ஸ் வடிவமைப்பு சிறப்புப் பயிற்சி",
+                    "org": "Coursera",
+                    "year": "2022"
+                },
+                {
+                    "title": "ஜாவாஸ்கிரிப்ட் கொள்கைகள்",
+                    "org": "FreeCodeCamp",
+                    "year": "2022"
+                }
+            ],
+            "testimonialTitle": "மக்கள் என்ன சொல்கிறார்கள்",
+            "testimonials": [
+                {
+                    "text": "எங்கள் ஸ்டார்ட்அப்பிற்காக அலெக்ஸ் சிறப்பான வலைத்தளத்தை உருவாக்கினார். விவரங்களில் கவனம் மற்றும் பதிலளிப்பு மிக அருமை.",
+                    "name": "சாரா ஜான்சன்",
+                    "role": "CEO, StartUp Inc."
+                },
+                {
+                    "text": "மிகவும் தொழில்முறை மற்றும் சுத்தமான வேலை. தொடர்பு தெளிவாக இருந்தது மற்றும் நேரத்தில் வழங்கப்பட்டது.",
+                    "name": "டேவிட் மில்லர்",
+                    "role": "ப்ரொடக்ட் மேலாளர்"
+                },
+                {
+                    "text": "அற்புதமான UI / UX திறன்கள். இறுதி முடிவு எங்கள் எதிர்பார்ப்புகளை மீறியது.",
+                    "name": "எம்மா வில்சன்",
+                    "role": "வடிவமைப்பு தலைவர்"
+                }
+            ]
+        },
+        "footer": {
+            "name": "அலெக்ஸ் மோர்கன்",
+            "tagline": "மதிப்புள்ள டிஜிட்டல் அனுபவங்களை உருவாக்குகிறேன்.",
+            "rights": "© 2026 அலெக்ஸ் மோர்கன். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+            "madeWith": "அன்புடன் உருவாக்கப்பட்டது",
+            "using": "ரியாக்ட் மற்றும் டெய்ல்விண்ட் பயன்படுத்தி"
+        },
+        "about": {
+            "title": "என்னை பற்றி",
+            "intro": "வடிவமைப்பில் கவனம் செலுத்தும் ஆர்வமுள்ள டெவலப்பர் நான். வலைத்தளங்கள் எவ்வாறு செயல்படுகின்றன என்ற ஆர்வத்துடன் என் பயணம் தொடங்கி, அர்த்தமுள்ள டிஜிட்டல் அனுபவங்களை உருவாக்கும் தொழிலாக வளர்ந்துள்ளது.",
+            "educationTitle": "கல்வி",
+            "education": {
+                "degree": "கணினி அறிவியலில் அறிவியல் பட்டம்",
+                "university": "டெக் பல்கலைக்கழகம்",
+                "description": "மென்பொருள் பொறியியல் மற்றும் மனித-கணினி தொடர்பில் சிறப்பு பெற்றேன். சிறப்புடன் பட்டம் பெற்றேன்.",
+                "tags": [
+                    "GPA: 3.8/4.0",
+                    "டீன்ஸ் பட்டியல்",
+                    "CS கிளப் தலைவர்"
+                ],
+                "year": "2020 - 2024"
+            },
+            "lifeWorkTitle": "வாழ்க்கை & வேலை",
+            "achievementsTitle": "முக்கிய சாதனைகள்",
+            "achievements": [
+                {
+                    "title": "ஹேக்கத்தான் வெற்றியாளர்",
+                    "desc": "மாநில ஹேக்கத்தான் 2023 முதல் இடம்"
+                },
+                {
+                    "title": "ஓபன் சோர்ஸ்",
+                    "desc": "முக்கிய ரெப்போக்களுக்கு 500+ பங்களிப்புகள்"
+                },
+                {
+                    "title": "உயர் மதிப்பீடு",
+                    "desc": "அதிக மதிப்பீடு பெற்ற அப் வொர்க் ஃப்ரீலான்சர்"
+                },
+                {
+                    "title": "வெளியீடு",
+                    "desc": "Daily.dev-இல் வெளியிடப்பட்ட தொழில்நுட்ப கட்டுரை"
+                }
+            ],
+            "resumeBtn": "முழு சுயவிவரம் பதிவிறக்கம்"
+        },
+        "contact": {
+            "title": "தொடர்பு கொள்ள",
+            "subtitle": "உங்களுக்கு ஒரு திட்டம் உள்ளதா அல்லது சும்மா வணக்கம் சொல்ல வேண்டுமா? உங்கள் செய்தியை கேட்க நான் விரும்புகிறேன்.",
+            "detailsTitle": "தொடர்பு விவரங்கள்",
+            "email": "மின்னஞ்சல்",
+            "whatsapp": "வாட்ஸ்அப்",
+            "location": "இருப்பிடம்",
+            "place": "சான் பிரான்சிஸ்கோ, காலிஃபோர்னியா (தொலைதூர வேலை கிடைக்கும்)",
+            "connectTitle": "இணைக்கவும்",
+            "messageTitle": "எனக்கு ஒரு செய்தி அனுப்புங்கள்",
+            "nameLabel": "பெயர்",
+            "namePlaceholder": "உங்கள் பெயர்",
+            "emailLabel": "மின்னஞ்சல்",
+            "emailPlaceholder": "your@email.com",
+            "messageLabel": "செய்தி",
+            "messagePlaceholder": "உங்கள் திட்டத்தைப் பற்றி சொல்லுங்கள்...",
+            "sendBtn": "செய்தி அனுப்பு"
+        }
+    }
+}

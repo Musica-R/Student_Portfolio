@@ -1,0 +1,366 @@
+* {
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Inter, sans-serif;
+}
+
+.about-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 80px;
+  background: #ffffff;
+}
+
+/* HEADER */
+.about-header {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.about-header p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+/* SECTION */
+.about-section {
+  width: 100%;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* SECTION TITLE */
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-title h2 {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* EDUCATION */
+.education-card {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.education-left p {
+  color: #4B5563;
+  font-size: 14px;
+}
+
+.edu {
+  font-size: 25px;
+  color: #2563eb;
+}
+
+.edu-h3 {
+  font-weight: bold;
+}
+
+.education-left {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edu-university {
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.edu-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.edu-tags span {
+  background: #EFF6FF;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.education-right {
+  display: flex;
+  align-items: flex-start;
+  color: #6b7280;
+}
+
+.right-bg {
+  background-color: #F3F4F6;
+  color: #4B5563;
+  padding: 5px 10px;
+  border-radius: 30px;
+  font-size: 12px;
+}
+
+/* GALLERY */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.gallery-card {
+  flex: 1 1 calc(33.333% - 20px);
+  height: 220px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about-star {
+  font-size: 25px;
+  color: #EAB308;
+}
+
+/* ACHIEVEMENTS */
+.achievements {
+  display: flex;
+  gap: 40px;
+}
+
+.achi-icon {
+  color: #2563eb;
+  font-size: 25px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  width: 40px;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.achi-trophy {
+  font-size: 25px;
+  color: #F97316;
+}
+
+.achievement-card {
+  background: #F9FAFB;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+.achievement-card p {
+  color: #4B5563;
+  font-size: 12px;
+}
+
+/* FOOTER */
+.about-footer {
+  display: flex;
+  justify-content: center;
+}
+
+.about-footer button {
+  background: #111827;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* RESPONSIVE */
+/* =========================
+   LAPTOP - 1024px
+========================= */
+@media (max-width: 1024px) {
+
+  .about-wrapper {
+    padding: 50px 24px;
+    gap: 60px;
+  }
+
+  .about-header h1 {
+    font-size: 32px;
+  }
+
+  .about-section {
+    max-width: 900px;
+  }
+
+  .education-card {
+    padding: 24px;
+  }
+
+  .gallery-card {
+    flex: 1 1 calc(50% - 20px);
+    height: 200px;
+  }
+
+  .achievements {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+
+  .achievement-card {
+    flex: 1 1 calc(50% - 20px);
+  }
+}
+
+/* =========================
+   TABLET - 768px
+========================= */
+@media (max-width: 768px) {
+
+  .about-wrapper {
+    padding: 40px 20px;
+    gap: 50px;
+  }
+
+  .about-header h1 {
+    font-size: 28px;
+  }
+
+  .about-header p {
+    font-size: 14px;
+  }
+
+  .about-section {
+    gap: 25px;
+  }
+
+  .section-title h2 {
+    font-size: 20px;
+  }
+
+  .education-card {
+    flex-direction: column;
+    gap: 20px;
+    padding: 22px;
+  }
+
+  .education-right {
+    align-items: flex-start;
+  }
+
+  .gallery {
+    gap: 16px;
+  }
+
+  .gallery-card {
+    flex: 1 1 100%;
+    height: 200px;
+  }
+
+  .achievements {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .achievement-card {
+    width: 100%;
+  }
+}
+
+/* =========================
+   MOBILE - 480px
+========================= */
+@media (max-width: 480px) {
+
+  .about-wrapper {
+    padding: 20px 16px;
+    gap: 40px;
+  }
+
+  .about-header h1 {
+    font-size: 24px;
+  }
+  .about-header {
+    text-align: start;
+  }
+  .about-header p {
+    font-size: 13px;
+    text-align: justify;
+    line-height: 1.6;
+  }
+
+  .section-title h2 {
+    font-size: 18px;
+  }
+
+  .education-card {
+    padding: 18px;
+  }
+
+  .edu {
+    font-size: 20px;
+  }
+
+  .edu-tags span {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .right-bg {
+    font-size: 11px;
+    padding: 4px 10px;
+  }
+
+  .gallery-card {
+    height: 180px;
+    border-radius: 12px;
+  }
+
+  .achievement-card {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .achievement-card p {
+    font-size: 11px;
+  }
+
+  .about-footer button {
+    width: 100%;
+    justify-content: center;
+    font-size: 13px;
+    padding: 12px 20px;
+  }
+}
